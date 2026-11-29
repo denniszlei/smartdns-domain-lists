@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:32:43.338436+00:00",
+  "generated_at": "2026-11-29T10:32:51.010482+00:00",
   "files": [
     {
       "name": "direct-list",
@@ -47,8 +47,8 @@
       "name": "reject-list",
       "source_url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt",
       "output": "dist/reject-list.txt",
-      "line_count": 204783,
-      "sha256": "26675384b93d9d479b873b5ee77ce4c2c988b1244e78c45f8b4a2af1e736bb2f"
+      "line_count": 205156,
+      "sha256": "b1e2451e8fffe61bf01b32e74b18b27209c386ad52659199bfdf8a2c15cec250"
     }
   ]
 }
