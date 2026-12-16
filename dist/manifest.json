@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T21:45:45.659277+00:00",
+  "generated_at": "2026-12-16T13:31:24.724132+00:00",
   "files": [
     {
       "name": "direct-list",
       "source_url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/direct-list.txt",
       "output": "dist/direct-list.txt",
-      "line_count": 108607,
-      "sha256": "5d5b9aedfef59e17b89be2e71a6ff1d37828603b1019e71a2dfdd6dbc89aeb73"
+      "line_count": 108563,
+      "sha256": "6b1cae89fca42183930b038847154c1b76bff9129712dba4dd3e7903c65d2626"
     },
     {
       "name": "cn-apple-list",
@@ -33,8 +33,8 @@
       "name": "proxy-list",
       "source_url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/proxy-list.txt",
       "output": "dist/proxy-list.txt",
-      "line_count": 27315,
-      "sha256": "55781e8af19ffe1b7d37004206ebdefd00bc32ce4a4aa9f1ccae4c763f45a103"
+      "line_count": 27322,
+      "sha256": "a3f51dcd11d6d4132239f99252efc74b055f506451fc81f929603733ea9d18aa"
     },
     {
       "name": "gfw-list",
@@ -47,8 +47,8 @@
       "name": "reject-list",
       "source_url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt",
       "output": "dist/reject-list.txt",
-      "line_count": 214969,
-      "sha256": "1faa56b55b3be5cc3f6ce4e8219cd2ce1a8eb795577af4f3f85cc3814b3b063d"
+      "line_count": 215328,
+      "sha256": "1c559abccfe8594328c80e3cfc641ca06b42c669947f15d32e4d57c5045f56c7"
     }
   ]
 }
